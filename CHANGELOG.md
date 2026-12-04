@@ -1,3 +1,9 @@
+## [2.0.1](https://github.com/DasRed/esbuild-plugin-time/compare/v2.0.0...v2.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* adding step by step guide link ([7e18398](https://github.com/DasRed/esbuild-plugin-time/commit/7e18398fedbe2407f3c004722565c4392e191110))
+
 ## [2.0.0](https://github.com/DasRed/esbuild-plugin-time/compare/v1.0.2...v2.0.0) (2026-11-24)
 
 ### ⚠ BREAKING CHANGES

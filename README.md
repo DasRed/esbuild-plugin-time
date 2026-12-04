@@ -6,6 +6,9 @@ CommonJS with TypeScript types, without runtime dependencies.
 Documentation: https://www.marco-starker.de/en/projects/esbuild-plugin-time/docs
 (Deutsch: https://www.marco-starker.de/de/projekte/esbuild-plugin-time/doku)
 
+New to esbuild? From installing it to a build script with plugins: https://www.marco-starker.de/en/guides/install-esbuild
+(Deutsch: https://www.marco-starker.de/de/anleitungen/install-esbuild)
+
 ## Quick start
 
 ```bash
